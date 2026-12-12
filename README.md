@@ -22,6 +22,10 @@ installed and logged in, git, and [Homebrew](https://brew.sh).
 brew install --cask gsquared-app/aizy/aizy
 ```
 
+Homebrew first asks you to trust this tap's cask; answer `y`. If you installed Aizy before
+Homebrew asked about trust, it refuses to load the cask until you run `brew trust --cask
+gsquared-app/aizy/aizy` once.
+
 That puts `Aizy.app` in your Applications folder and the `aizy` command on your PATH. Open Aizy:
 it starts its service, which runs your sessions now and at each login, and asks before it adds
 its hooks to Claude Code's settings. [Getting started](https://aizy.gsquared.app/getting-started/)
