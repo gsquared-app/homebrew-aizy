@@ -1,0 +1,54 @@
+Aizy
+Copyright (c) 2026 Gsquared Studio LLC. All rights reserved.
+
+1. The Aizy software
+
+"Aizy" means the Aizy application for macOS, iOS and iPadOS, the programs that come with it
+(including aizy, aizyd, aizy-session and aizy-browser), its plugins and its documentation, in
+every version, as published in this repository's releases or elsewhere by Gsquared Studio LLC.
+
+Gsquared Studio LLC grants you a free, non-exclusive, non-transferable license to install and
+use Aizy, for any purpose, personal or commercial, on any number of devices you own or
+control.
+
+You may not:
+
+  - copy, redistribute, sell, rent, lend or sublicense Aizy, or publish it for others to
+    download, except that you may keep copies for your own backups;
+  - modify Aizy, or make works derived from it;
+  - decompile, disassemble or reverse engineer Aizy, except to the extent that the law that
+    applies to you permits it despite this restriction;
+  - remove or change any notice of copyright or of this license in it.
+
+Gsquared Studio LLC keeps every right in Aizy that this license does not grant you. It may
+change these terms for later versions; the terms of the version you have stay as they were.
+
+AIZY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL GSQUARED STUDIO LLC BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH AIZY OR THE USE OF OR OTHER DEALINGS IN AIZY.
+
+Aizy runs Claude Code, which is Anthropic's, under Anthropic's own terms; this license grants
+nothing in it.
+
+2. This tap's own files
+
+The files of this repository other than Aizy's release downloads (the cask, Casks/aizy.rb, and
+README.md) are under the MIT License:
+
+Copyright (c) 2026 Gsquared Studio LLC
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of these files, to
+deal in them without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of them, and to permit
+persons to whom they are furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the files.
+
+THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE FILES OR THE USE OR OTHER DEALINGS IN THE FILES.
