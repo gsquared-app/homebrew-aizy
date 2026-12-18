@@ -2,8 +2,8 @@
 # with the release's version and sha256, so a change made in this tap is replaced by the
 # next release: make it in Aizy's repo (tap/Casks/aizy.rb).
 cask "aizy" do
-  version "1.1.1"
-  sha256 "e5c3f188b69696889896da05150e9c0fa8ab76ad5257743d9ead48e294f914f0"
+  version "1.2.0"
+  sha256 "cf9c61070fdf470b1e667d61bf49176069a3a3a46574b8d691fae522dbc9a9a7"
 
   url "https://github.com/gsquared-app/homebrew-aizy/releases/download/v#{version}/Aizy-#{version}.zip"
   name "Aizy"
@@ -20,12 +20,6 @@ cask "aizy" do
   # A link, so `aizy` is the CLI of the app that is installed, and the path that
   # `aizy hooks install` writes into Claude Code's settings is the one in /Applications.
   binary "#{appdir}/Aizy.app/Contents/Helpers/aizy"
-
-  # Aizy is not notarised, and macOS refuses to open a quarantined app that is not.
-  # Remove this once it is signed with a Developer ID and notarised.
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Aizy.app"]
-  end
 
   # An uninstall stops aizyd and takes its launch agent out; an upgrade, which runs this too,
   # leaves aizyd running, and it hands over to the new build once that is in place. Homebrew
