@@ -2,8 +2,8 @@
 # with the release's version and sha256, so a change made in this tap is replaced by the
 # next release: make it in Aizy's repo (tap/Casks/aizy.rb).
 cask "aizy" do
-  version "1.2.0"
-  sha256 "cf9c61070fdf470b1e667d61bf49176069a3a3a46574b8d691fae522dbc9a9a7"
+  version "1.3.0"
+  sha256 "c811b846bf678533563adceba78d325351bac3d25933ae6010d16b6bce98a813"
 
   url "https://github.com/gsquared-app/homebrew-aizy/releases/download/v#{version}/Aizy-#{version}.zip"
   name "Aizy"
@@ -52,7 +52,7 @@ cask "aizy" do
     After an upgrade the running aizyd hands over to the new one by itself, within a
     minute, and running sessions carry on. If `aizy ping` then finds none, open Aizy.
 
-    From here on Aizy updates itself: it looks for a newer build once a day, and at once
+    From here on Aizy updates itself: it looks for a newer build every hour, and at once
     with Check for Updates… in its Aizy menu.
   EOS
 end

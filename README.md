@@ -33,7 +33,7 @@ goes on from there.
 
 ## Updates
 
-Aizy updates itself. It looks for a new release once a day, and at once with **Check for
+Aizy updates itself. It looks for a new release every hour, and at once with **Check for
 Updates…** in its Aizy menu, and asks before it installs one. Running sessions carry on through
 an update. `brew upgrade` leaves it alone, since Aizy does this itself.
 
