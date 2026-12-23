@@ -54,6 +54,40 @@ brew reinstall --cask aizy
 
 Your sessions, settings and paired devices stay as they were.
 
+## Betas
+
+Before a large release, a few people try it first. A beta is a cask of its own, `aizy@beta`, and
+an Aizy you installed with `aizy` is never offered one. When there is one, change to it with:
+
+```sh
+brew update
+brew uninstall --cask aizy
+brew install --cask gsquared-app/aizy/aizy@beta
+```
+
+Then open Aizy. Your sessions carry on, and your projects, settings and paired devices stay. Leave
+out `--zap`, which removes them. A beta updates itself to each later beta, and then to the release
+itself, after which you get ordinary releases again. Homebrew still knows it as `aizy@beta` then,
+until you run:
+
+```sh
+brew update
+brew trust --cask gsquared-app/aizy/aizy
+brew migrate --cask aizy
+```
+
+To go back before that:
+
+```sh
+brew uninstall --cask aizy@beta
+brew install --cask gsquared-app/aizy/aizy
+```
+
+Then open Aizy. Going back from a beta of 2.0.0 to 1.3.0 keeps your sessions, projects, settings and
+paired devices. What 1.3.0 does not know is lost: questions that sessions asked you, runs, and which
+shell your terminals start. Layouts you saved in 2.0.0, and how you arranged its panes and sidebar,
+are not shown in 1.3.0.
+
 ## Ways of working
 
 A way of working is a Claude Code plugin that tells Aizy which roles a session can have, what
