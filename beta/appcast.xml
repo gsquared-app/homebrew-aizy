@@ -3,10 +3,10 @@
   <channel>
     <title>Aizy</title>
     <item>
-      <title>2.0.0-beta.1</title>
-      <pubDate>Wed, 23 Dec 2026 01:43:28 +0000</pubDate>
-      <sparkle:version>3376</sparkle:version>
-      <sparkle:shortVersionString>2.0.0-beta.1</sparkle:shortVersionString>
+      <title>2.0.0-beta.2</title>
+      <pubDate>Wed, 23 Dec 2026 23:31:56 +0000</pubDate>
+      <sparkle:version>3403</sparkle:version>
+      <sparkle:shortVersionString>2.0.0-beta.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -36,6 +36,9 @@
 &lt;li&gt;What Aizy decided while you were away is a row too, until you dismiss or overrule it, also once its work has merged: it is then under the session that started the work. Overrule it there with another option or your own words; for merged work, the orchestrator files a todo for the change. Dismiss, in the row's menu or its pane, or &lt;code&gt;aizy question dismiss&lt;/code&gt;, says that one is fine: its row goes on every device, and the run's summary still has it. (aizy-8hv.3, aizy-8hv.13)&lt;/li&gt;
 &lt;li&gt;Checking Away while questions wait lists them and asks whether to answer them as recommended or leave them open. (aizy-8hv.3)&lt;/li&gt;
 &lt;li&gt;**Help ▸ Licences** shows the open-source software Aizy is built with and its licences, and so does &lt;code&gt;aizy licences&lt;/code&gt;. On a phone or tablet it is in Settings. (aizy-bd5)&lt;/li&gt;
+&lt;li&gt;If you have set no status line in Claude Code, Aizy now draws one under Claude's prompt: the model and how much of the context is used. Choose what it shows in **Settings ▸ Claude** or with &lt;code&gt;aizy config status-line&lt;/code&gt;, from the effort and the cost to the git branch and your limits, or turn it off with &lt;code&gt;aizy config status-line off&lt;/code&gt;. A status line of your own stays as it is. (aizy-lbb)&lt;/li&gt;
+&lt;li&gt;A run that has ended or was stopped has **Dismiss**, in its page and in its row's menu, which takes its Last Run row away on every device. &lt;code&gt;aizy run dismiss&lt;/code&gt; does the same. (aizy-8hv.16)&lt;/li&gt;
+&lt;li&gt;A document or a checklist can be in a group in the sidebar, by itself, under the group's name: drag its row onto the group, or use **Move to Group** in its menu, and **Remove from Group** or a drag onto the project's name takes it out. &lt;code&gt;aizy group add PROJECT GROUP --doc ID&lt;/code&gt; and &lt;code&gt;aizy group remove PROJECT --doc ID&lt;/code&gt; do the same. A document that goes when its worktree is removed now says so on its row, **temporary**, and in its menu; &lt;code&gt;aizy doc list&lt;/code&gt; marks it too. (aizy-c96)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
@@ -54,6 +57,7 @@
 &lt;li&gt;A run ends by itself once every step you picked is done, and its page stays as the summary. A step that is stuck keeps the run open until you try it again, mark it done or stop the run. Close Run is now Stop, which says that the sessions at work keep running and are still merged; on the command line it is &lt;code&gt;aizy run stop&lt;/code&gt;. (aizy-8hv.9)&lt;/li&gt;
 &lt;li&gt;With the orchestrator, a todo that needs something another session is using, such as a virtual machine, is started all the same and waits for its turn, where its session used to stop. &lt;code&gt;slot:&lt;/code&gt; labels on todos do nothing there any more. (aizy-8hv.10)&lt;/li&gt;
 &lt;li&gt;**Text size** in Settings, which was the transcript's alone, also sets the text of checklists, questions, what a session needs you to do, and runs, on a computer. Open ones take it at once. (aizy-8hv.14)&lt;/li&gt;
+&lt;li&gt;The app's menus are shorter and each has what belongs to it. The **+** over the sidebar now ends with **Add Host…**, and lists your projects under **New Session ▸** instead of a row for each. A computer's menu has only what is the computer's: it starts a chat or a terminal, and sessions are started from a project's menu or the **+**. What is seldom needed is one step down: **Maintenance ▸** and **Connection ▸** on a computer, **Maintenance ▸** on a project, and **New ▸**, **Worktree ▸** and **Copy ▸** on a session, whose Sent Link items are there only when it sent a link. The **⋯** over the sidebar opens with how the sidebar is arranged, **Devices…** is now **Devices with Access…**, and **Show Host** and a hidden project's **Show** are in the View menu, no longer in Session. No menu item is red, and deleting a note asks first. (aizy-1t5)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Fixed&lt;/h3&gt;
 &lt;ul&gt;
@@ -80,8 +84,9 @@
 &lt;li&gt;A document that changes while Aizy is still opening it, as when Claude saves it twice in a row, opens where you had read to and shows the last change. It could open at its top, or go on showing the page as it was before the change. (aizy-sdc.97)&lt;/li&gt;
 &lt;li&gt;When you click a link from one page of a document to another and the document changes just then, the new page opens at its top. It could open as far down as you had scrolled the page you left, or on Linux and Windows not open at all. (aizy-uhx)&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;aizy attach&lt;/code&gt; to a session where &lt;code&gt;tig&lt;/code&gt; or another full-screen program had run, from a taller terminal, no longer draws all that follows over one row, and leaving a session no longer leaves your terminal scrolling in only a part of its window. (aizy-xcp)&lt;/li&gt;
+&lt;li&gt;In a merge-request project, a new worktree no longer shows the merged request of an earlier worktree whose branch had the same name. (aizy-o6a)&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.1/Aizy-2.0.0-beta.1.zip" length="20004666" type="application/octet-stream" sparkle:edSignature="ScvFONWEp2zqzDVRstOJ0EjD3Zc3jkE6e6A0ZVUSyjRLOqb15RJHbRYcDKZGzeuZiOexLzChqoliRo9d4/RVDw=="/>
+      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.2/Aizy-2.0.0-beta.2.zip" length="20120508" type="application/octet-stream" sparkle:edSignature="COBm5ohFvfN/XWyALeJ4g+CTBbIXU+8ho0TkBritMd6eus3tvQxWA+7flqUllCKah94EGAmLH7kApRy+A+y/DQ=="/>
     </item>
   </channel>
 </rss>
