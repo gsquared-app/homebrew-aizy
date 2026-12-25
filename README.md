@@ -15,7 +15,7 @@ The docs are at **[aizy.gsquared.app](https://aizy.gsquared.app)**.
 
 ## Install
 
-You need a Mac with Apple silicon on macOS 27 or later, [Claude Code](https://claude.com/claude-code)
+You need an Apple silicon or Intel Mac on macOS 26 or later, [Claude Code](https://claude.com/claude-code)
 installed and logged in, git, and [Homebrew](https://brew.sh).
 
 ```sh
@@ -104,7 +104,8 @@ larger piece of work. Three more, for security work, are published as their own 
 - **[aizy-remediation](https://github.com/gsquared-app/aizy-remediation)**: confirming, fixing
   and testing penetration-test findings, a fixer and a verifier per finding.
 
-Add one, turn it on for a project, and start its lead:
+They need Aizy 2.0 or later, and none has been through a real engagement yet: read a way's roles
+before you run it. Add one, turn it on for a project, and start its lead:
 
 ```sh
 aizy plugin add https://github.com/gsquared-app/aizy-red-team.git
@@ -112,7 +113,11 @@ aizy project set <project> --way aizy-red-team
 aizy session new <project> --role aizy-red-team:lead
 ```
 
-[Ways of working](https://aizy.gsquared.app/features/ways-of-working/) in the docs says more.
+`--way` sets every way the project has on, so this turns off any it has now, `aizy-orchestra`
+included. To keep one, name it too: `--way aizy-orchestra --way aizy-red-team`.
+
+[Security work as a team of Claudes](https://aizy.gsquared.app/security/) shows how you work with
+each, and [Your own way of working](https://aizy.gsquared.app/ways-of-working/) how to write one.
 
 ## License
 

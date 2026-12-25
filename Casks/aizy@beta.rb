@@ -2,8 +2,8 @@
 # with the release's version and sha256, so a change made in this tap is replaced by the
 # next release: make it in Aizy's repo (tap/Casks/aizy.rb).
 cask "aizy@beta" do
-  version "2.0.0-beta.2"
-  sha256 "560a7ab5191f38f6097207f8b768b4e1e3134e11b592a8ea5f5b232da1821b24"
+  version "2.0.0-beta.3"
+  sha256 "7bd71dc145ef87bd8c8213cb1ea199cac3f03d7346a3881dfe04be74600ad49b"
 
   url "https://github.com/gsquared-app/homebrew-aizy/releases/download/v#{version}/Aizy-#{version}.zip"
   name "Aizy beta"
@@ -14,8 +14,8 @@ cask "aizy@beta" do
   # and upgrades an Aizy from before it did, 0.1.1 and older.
   auto_updates true
   conflicts_with cask: "gsquared-app/aizy/aizy"
-  depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  # macOS 26 or later; the build is universal, so there is no arch line.
+  depends_on macos: :tahoe
 
   app "Aizy.app"
   # A link, so `aizy` is the CLI of the app that is installed, and the path that
