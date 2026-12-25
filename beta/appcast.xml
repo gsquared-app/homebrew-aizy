@@ -3,10 +3,10 @@
   <channel>
     <title>Aizy</title>
     <item>
-      <title>2.0.0-beta.3</title>
-      <pubDate>Fri, 25 Dec 2026 00:44:54 +0000</pubDate>
-      <sparkle:version>3546</sparkle:version>
-      <sparkle:shortVersionString>2.0.0-beta.3</sparkle:shortVersionString>
+      <title>2.0.0-beta.4</title>
+      <pubDate>Fri, 25 Dec 2026 17:17:24 +0000</pubDate>
+      <sparkle:version>3596</sparkle:version>
+      <sparkle:shortVersionString>2.0.0-beta.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -49,6 +49,8 @@
 &lt;li&gt;Each project lists what Aizy holds for it outside your repository under Stored Documents, at the end of the project: pages you closed, pages a session wrote and never showed you, and the pages of removed worktrees, each with what it takes on the disk and where it is from. Click one to read it, and open it again or delete it from its menu. Delete All Stored Documents… clears them at once, and &lt;code&gt;aizy doc list --stored&lt;/code&gt; and &lt;code&gt;aizy doc delete&lt;/code&gt; do the same from the command line. (aizy-gww)&lt;/li&gt;
 &lt;li&gt;A session can move a page out of Aizy's folder into your repository, with its images: ask one in a worktree to "move that plan into docs/notes", or run &lt;code&gt;aizy doc move ID docs/notes&lt;/code&gt; there. (aizy-gww)&lt;/li&gt;
 &lt;li&gt;A terminal's dot now tells a command at work from one that is quiet. The dashed blue ring is a command that uses the processor or prints; a solid blue dot is one that has done neither for about five seconds (ten on Linux), such as a script stopped at a question, a &lt;code&gt;sleep&lt;/code&gt; or a server with no requests. &lt;code&gt;aizy session list&lt;/code&gt; says &lt;code&gt;terminal, working (quiet)&lt;/code&gt;. (aizy-q9w)&lt;/li&gt;
+&lt;li&gt;A worktree can start from, and be merged into, another branch than the project's target: &lt;code&gt;aizy worktree new --base &amp;lt;branch&amp;gt;&lt;/code&gt; and &lt;code&gt;aizy session new --base &amp;lt;branch&amp;gt;&lt;/code&gt; make one, in a project Aizy merges itself. Merge, &lt;code&gt;aizy worktree check&lt;/code&gt;, abandon, prune and &lt;code&gt;aizy queue&lt;/code&gt; then go by that branch, which is merged into without being checked out, so your main checkout stays where it is. &lt;code&gt;aizy worktree set --base&lt;/code&gt; moves a worktree that has no commit of its own yet to another branch. (aizy-m3f.1)&lt;/li&gt;
+&lt;li&gt;Large work can have a branch of its own, an epic, that reaches your target branch only when you say so. With the orchestrator, say "Start the Codex epic": a todo filed under that epic in your tracker then starts from the epic's branch and is merged into it, "How far is Codex?" says where it stands, and "Land Codex" brings it all to the target branch. Aizy merges the target branch into each epic as it moves, and starts a session to resolve it when the two conflict. &lt;code&gt;aizy epic&lt;/code&gt; does the same from a terminal, and &lt;code&gt;aizy project set --at-once&lt;/code&gt; sets how many of a project's sessions Aizy starts at once. (aizy-m3f.2)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
@@ -72,6 +74,7 @@
 &lt;li&gt;An Epic Leader keeps a plan of its effort that is always current, as a row under its session: what is done, what you can test and how, what comes next, what waits on other people, and what was decided. You tick boxes in it, and it no longer puts tables in the chat. Aizy tells the leader when a merge request of its workers has merged, so you don't have to, and the workers' questions and needs are rows in the sidebar that you answer there. While you're away a leader starts nothing by itself any more. &lt;code&gt;/aizy-epics:catch-up&lt;/code&gt; asks every Epic Leader on a computer to bring its plan up to date. A leader you started before this writes its plan when its session next starts. (aizy-8hv.18)&lt;/li&gt;
 &lt;li&gt;Closing a document no longer leaves its file on your disk out of sight: a page in Aizy's own folders moves to its project's Stored Documents, which takes the place of Orphaned Documents. Every document there, open or not, has Delete Document… in its menu. (aizy-gww)&lt;/li&gt;
 &lt;li&gt;A host is marked older, with **Update Aizy**, only when there is an update for that computer to install, and the sidebar says which version. Before, a host was compared with your own Aizy, so the button could stay with nothing to install. &lt;code&gt;aizy host list&lt;/code&gt; says the same. (aizy-dq6)&lt;/li&gt;
+&lt;li&gt;Aizy no longer guesses that work is stuck. A session that ended, stopped without a word, waits at a prompt or runs a long final test is no longer marked "Stuck" in orange, counted as stuck in a run, or reported to the orchestrator, which went after sessions you had told to wait: the session's own dot says how it is. Two things are still said, as what happened: "Merge refused: ..." when Aizy could not merge a worktree, and "Could not start: ..." for a step of a run, which the run's pane lists under Went Wrong. Such a worktree still holds up no other in the landing queue. In a way of working of your own, &lt;code&gt;hears: ["refused"]&lt;/code&gt; is the new word for &lt;code&gt;hears: ["stuck"]&lt;/code&gt;, which is still read. (aizy-ind)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Fixed&lt;/h3&gt;
 &lt;ul&gt;
@@ -101,8 +104,9 @@
 &lt;li&gt;In a merge-request project, a new worktree no longer shows the merged request of an earlier worktree whose branch had the same name. (aizy-o6a)&lt;/li&gt;
 &lt;li&gt;In Settings, quick clicks on a computer that is slow to answer all count: turning on two ways of working one right after the other keeps both, and so do steps of the percentage at which models are avoided. The second click used to undo the first. (aizy-hf3)&lt;/li&gt;
 &lt;li&gt;On a Mac, a letter held down in a terminal repeats, as &lt;code&gt;j&lt;/code&gt; in &lt;code&gt;vi&lt;/code&gt; or &lt;code&gt;tig&lt;/code&gt;: it moved one line and no more, since macOS offered the letter's accents instead. A letter held in Aizy's other text fields repeats too; Option still types an accent. (aizy-7p7)&lt;/li&gt;
+&lt;li&gt;On macOS 26, a newly installed Aizy could stay offline for good, with "Aizy could not start its service, aizyd" in the sidebar, however often it was opened or installed again. Aizy now puts that right by itself as it opens. (aizy-1bp)&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.3/Aizy-2.0.0-beta.3.zip" length="40237074" type="application/octet-stream" sparkle:edSignature="Y00uTLngH/7UQWPYemwfSEiFFz25FxEJ2kFuNZxgwhknCi1Gmg2OAxHSmYlVsBESxu0RXePK7OCyhmDL8x63BA=="/>
+      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.4/Aizy-2.0.0-beta.4.zip" length="40997815" type="application/octet-stream" sparkle:edSignature="UNkUVkSCxlhGfL9/OV19C95gKoLuYfxSr6bMAeQUfQ4SDAb1SydAhSlGG43LxlRgmOf8AXochMdtumXW7T9qDQ=="/>
     </item>
   </channel>
 </rss>
