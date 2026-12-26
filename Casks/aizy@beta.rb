@@ -2,8 +2,8 @@
 # with the release's version and sha256, so a change made in this tap is replaced by the
 # next release: make it in Aizy's repo (tap/Casks/aizy.rb).
 cask "aizy@beta" do
-  version "2.0.0-beta.4"
-  sha256 "e0703c0ff61597db1d6484bd35cc2b9229020c5971ef15698868ed5859eda526"
+  version "2.0.0-beta.5"
+  sha256 "22c81a7bb98afcb09e96545190606c7d0479c82994c989c7c11f80236092cb83"
 
   url "https://github.com/gsquared-app/homebrew-aizy/releases/download/v#{version}/Aizy-#{version}.zip"
   name "Aizy beta"
