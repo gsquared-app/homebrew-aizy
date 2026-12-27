@@ -3,10 +3,10 @@
   <channel>
     <title>Aizy</title>
     <item>
-      <title>2.0.0-beta.6</title>
-      <pubDate>Sun, 27 Dec 2026 04:47:19 +0000</pubDate>
-      <sparkle:version>3819</sparkle:version>
-      <sparkle:shortVersionString>2.0.0-beta.6</sparkle:shortVersionString>
+      <title>2.0.0-beta.7</title>
+      <pubDate>Sun, 27 Dec 2026 17:33:40 +0000</pubDate>
+      <sparkle:version>3856</sparkle:version>
+      <sparkle:shortVersionString>2.0.0-beta.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -73,6 +73,9 @@
 &lt;li&gt;Codex's five-hour and weekly limits are shown beside Claude's at the top of a computer's section, and &lt;code&gt;aizy usage&lt;/code&gt; lists them with the plan. (aizy-frr.7)&lt;/li&gt;
 &lt;li&gt;A session can run Google's Antigravity CLI: **New Session with Antigravity** is in every menu that starts a session, on each computer that has it, and &lt;code&gt;aizy session new myapp --agent antigravity&lt;/code&gt; starts one from a terminal. Its row shows when it works, needs you or is done, its details show its model and how full its context is, a restart or resume carries on its conversation, and its plan's limits are shown beside Claude's. (aizy-frr.9)&lt;/li&gt;
 &lt;li&gt;An Antigravity session has its transcript in Aizy: Show Transcript, Find and notes work in it, and &lt;code&gt;aizy session transcript&lt;/code&gt; prints it. Search finds what was said in every Antigravity conversation on the computer, also ones Aizy didn't start, and Resume there carries one of a project on. (aizy-frr.10)&lt;/li&gt;
+&lt;li&gt;Resume in the Worktrees list, and &lt;code&gt;aizy worktree open&lt;/code&gt;, carry on the last session in a closed worktree when it was Codex's or Antigravity's too, also one you ran in a terminal there. (aizy-frr.12)&lt;/li&gt;
+&lt;li&gt;**Ask Claude to Find It** and &lt;code&gt;/aizy:find-session&lt;/code&gt; also look through what tools printed in Codex's and Antigravity's sessions, and &lt;code&gt;aizy project transcripts&lt;/code&gt; lists their files. (aizy-frr.12)&lt;/li&gt;
+&lt;li&gt;A Codex conversation that you forked, or where you went back to an earlier prompt, has its whole transcript in Aizy: Show Transcript, Find, notes and Search go back to its beginning, not only to where you forked it or went back. (aizy-frr.11)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
@@ -99,6 +102,7 @@
 &lt;li&gt;Aizy no longer guesses that work is stuck. A session that ended, stopped without a word, waits at a prompt or runs a long final test is no longer marked "Stuck" in orange, counted as stuck in a run, or reported to the orchestrator, which went after sessions you had told to wait: the session's own dot says how it is. Two things are still said, as what happened: "Merge refused: ..." when Aizy could not merge a worktree, and "Could not start: ..." for a step of a run, which the run's pane lists under Went Wrong. Such a worktree still holds up no other in the landing queue. In a way of working of your own, &lt;code&gt;hears: ["refused"]&lt;/code&gt; is the new word for &lt;code&gt;hears: ["stuck"]&lt;/code&gt;, which is still read. (aizy-ind)&lt;/li&gt;
 &lt;li&gt;Runs are gone, with &lt;code&gt;aizy run&lt;/code&gt;, the Run and Last Run rows and their page. A project's next release, its hot fix releases and its epics do what a run did, and each has a row in the sidebar: plan them with the orchestrator, or with &lt;code&gt;aizy release&lt;/code&gt; and &lt;code&gt;aizy epic&lt;/code&gt;. A run a computer still had is dropped when it updates, and the sessions it had started carry on. Text size in Settings is now under Transcripts, Checklists and Questions. (aizy-m3f.9)&lt;/li&gt;
 &lt;li&gt;What a project's target branch still waits for is the **Main Queue** in the sidebar, in place of Next Release and the rows of releases that were cut: how much is left, the sessions at work on it and the todos that wait. It goes by itself once the last has merged. **Merged Since Last Release…**, in the project's menu, lists what merged, with dates, and starts over when you tag a release on that branch. The empty groups Next Release and Waiting to Merge, from before, are deleted. (aizy-m3f.11)&lt;/li&gt;
+&lt;li&gt;Aizy no longer cuts a release onto a branch of its own, checks it, picks fixes onto it or opens a hot fix release: &lt;code&gt;aizy release cut&lt;/code&gt;, &lt;code&gt;check&lt;/code&gt;, &lt;code&gt;checked&lt;/code&gt;, &lt;code&gt;out&lt;/code&gt;, &lt;code&gt;open&lt;/code&gt; and &lt;code&gt;pick&lt;/code&gt; are gone, with &lt;code&gt;--release&lt;/code&gt; and &lt;code&gt;--on-branch&lt;/code&gt;, &lt;code&gt;/aizy:pick&lt;/code&gt; and &lt;code&gt;afterCut&lt;/code&gt; in a way of working. A project has its next release alone, the list of what its target branch waits for, and a release is the tag you make there. A fix for a release that is out is written on a branch you make from its tag, in a session started with &lt;code&gt;aizy session new --base&lt;/code&gt;: ask the orchestrator for it in plain words. A release you had cut gives its list to the next release (aizy-m3f.12)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Fixed&lt;/h3&gt;
 &lt;ul&gt;
@@ -130,7 +134,7 @@
 &lt;li&gt;On a Mac, a letter held down in a terminal repeats, as &lt;code&gt;j&lt;/code&gt; in &lt;code&gt;vi&lt;/code&gt; or &lt;code&gt;tig&lt;/code&gt;: it moved one line and no more, since macOS offered the letter's accents instead. A letter held in Aizy's other text fields repeats too; Option still types an accent. (aizy-7p7)&lt;/li&gt;
 &lt;li&gt;On macOS 26, a newly installed Aizy could stay offline for good, with "Aizy could not start its service, aizyd" in the sidebar, however often it was opened or installed again. Aizy now puts that right by itself as it opens. (aizy-1bp)&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.6/Aizy-2.0.0-beta.6.zip" length="43203384" type="application/octet-stream" sparkle:edSignature="9/WWI2S/WxqhLzOwCOIwrmr73CQxPiaX0OH5ljRrvkldq5g+g1AVkw3UdJJ9dKskNnYRnGEl3p0P81OwIbKSAQ=="/>
+      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.7/Aizy-2.0.0-beta.7.zip" length="42735492" type="application/octet-stream" sparkle:edSignature="DmK/6xa0p5+FghEuzdoQQUZrgZ3dg116W1/CjqThXEzy8HBg/1xG7w219xQjdH//o5IwIfMSOPblJWx96bYuAw=="/>
     </item>
   </channel>
 </rss>
