@@ -3,10 +3,10 @@
   <channel>
     <title>Aizy</title>
     <item>
-      <title>2.0.0-beta.7</title>
-      <pubDate>Sun, 27 Dec 2026 17:33:40 +0000</pubDate>
-      <sparkle:version>3856</sparkle:version>
-      <sparkle:shortVersionString>2.0.0-beta.7</sparkle:shortVersionString>
+      <title>2.0.0-beta.8</title>
+      <pubDate>Sun, 27 Dec 2026 18:36:38 +0000</pubDate>
+      <sparkle:version>3861</sparkle:version>
+      <sparkle:shortVersionString>2.0.0-beta.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -134,7 +134,7 @@
 &lt;li&gt;On a Mac, a letter held down in a terminal repeats, as &lt;code&gt;j&lt;/code&gt; in &lt;code&gt;vi&lt;/code&gt; or &lt;code&gt;tig&lt;/code&gt;: it moved one line and no more, since macOS offered the letter's accents instead. A letter held in Aizy's other text fields repeats too; Option still types an accent. (aizy-7p7)&lt;/li&gt;
 &lt;li&gt;On macOS 26, a newly installed Aizy could stay offline for good, with "Aizy could not start its service, aizyd" in the sidebar, however often it was opened or installed again. Aizy now puts that right by itself as it opens. (aizy-1bp)&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.7/Aizy-2.0.0-beta.7.zip" length="42735492" type="application/octet-stream" sparkle:edSignature="DmK/6xa0p5+FghEuzdoQQUZrgZ3dg116W1/CjqThXEzy8HBg/1xG7w219xQjdH//o5IwIfMSOPblJWx96bYuAw=="/>
+      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.8/Aizy-2.0.0-beta.8.zip" length="42735467" type="application/octet-stream" sparkle:edSignature="bR95GRRTs1NDNGhpTUf6qLKTkFLXFWN4BPFk+prFIDE7uWEUEKJBSbQ8PJ/C8WPsTNC0EbQYCYK1nBb+cJyhCw=="/>
     </item>
   </channel>
 </rss>
