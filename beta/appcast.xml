@@ -3,10 +3,10 @@
   <channel>
     <title>Aizy</title>
     <item>
-      <title>2.0.0-beta.8</title>
-      <pubDate>Sun, 27 Dec 2026 18:36:38 +0000</pubDate>
-      <sparkle:version>3861</sparkle:version>
-      <sparkle:shortVersionString>2.0.0-beta.8</sparkle:shortVersionString>
+      <title>2.0.0-beta.9</title>
+      <pubDate>Mon, 28 Dec 2026 00:35:40 +0000</pubDate>
+      <sparkle:version>3876</sparkle:version>
+      <sparkle:shortVersionString>2.0.0-beta.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -133,8 +133,10 @@
 &lt;li&gt;In Settings, quick clicks on a computer that is slow to answer all count: turning on two ways of working one right after the other keeps both, and so do steps of the percentage at which models are avoided. The second click used to undo the first. (aizy-hf3)&lt;/li&gt;
 &lt;li&gt;On a Mac, a letter held down in a terminal repeats, as &lt;code&gt;j&lt;/code&gt; in &lt;code&gt;vi&lt;/code&gt; or &lt;code&gt;tig&lt;/code&gt;: it moved one line and no more, since macOS offered the letter's accents instead. A letter held in Aizy's other text fields repeats too; Option still types an accent. (aizy-7p7)&lt;/li&gt;
 &lt;li&gt;On macOS 26, a newly installed Aizy could stay offline for good, with "Aizy could not start its service, aizyd" in the sidebar, however often it was opened or installed again. Aizy now puts that right by itself as it opens. (aizy-1bp)&lt;/li&gt;
+&lt;li&gt;A Claude account's usage no longer goes back to an old number when a session that has been idle for days draws its status line again: the newest reading stays, with its age, in the sidebar, in &lt;code&gt;aizy usage&lt;/code&gt; and in the status line Aizy draws. (aizy-w7h)&lt;/li&gt;
+&lt;li&gt;Making a worktree no longer now and then empties the project's list of worktrees in the sidebar for a moment, or makes another request fail with "failed to read .git/worktrees/…/commondir", when Aizy looked at the list just as git was making it. (aizy-4xd)&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.8/Aizy-2.0.0-beta.8.zip" length="42735467" type="application/octet-stream" sparkle:edSignature="bR95GRRTs1NDNGhpTUf6qLKTkFLXFWN4BPFk+prFIDE7uWEUEKJBSbQ8PJ/C8WPsTNC0EbQYCYK1nBb+cJyhCw=="/>
+      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.9/Aizy-2.0.0-beta.9.zip" length="42728185" type="application/octet-stream" sparkle:edSignature="HX08aswUIMIlbf3YFLfatSHbvzbIN9UaR5wmTI6CKA0I7Q/VFzSgCP3vaT5ZTNCowBhk5oEiXOQq5oV3FWMWAw=="/>
     </item>
   </channel>
 </rss>
