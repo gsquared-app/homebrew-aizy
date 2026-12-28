@@ -3,10 +3,10 @@
   <channel>
     <title>Aizy</title>
     <item>
-      <title>2.0.0-beta.9</title>
-      <pubDate>Mon, 28 Dec 2026 00:35:40 +0000</pubDate>
-      <sparkle:version>3876</sparkle:version>
-      <sparkle:shortVersionString>2.0.0-beta.9</sparkle:shortVersionString>
+      <title>2.0.0-beta.10</title>
+      <pubDate>Mon, 28 Dec 2026 03:08:12 +0000</pubDate>
+      <sparkle:version>3881</sparkle:version>
+      <sparkle:shortVersionString>2.0.0-beta.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -103,6 +103,8 @@
 &lt;li&gt;Runs are gone, with &lt;code&gt;aizy run&lt;/code&gt;, the Run and Last Run rows and their page. A project's next release, its hot fix releases and its epics do what a run did, and each has a row in the sidebar: plan them with the orchestrator, or with &lt;code&gt;aizy release&lt;/code&gt; and &lt;code&gt;aizy epic&lt;/code&gt;. A run a computer still had is dropped when it updates, and the sessions it had started carry on. Text size in Settings is now under Transcripts, Checklists and Questions. (aizy-m3f.9)&lt;/li&gt;
 &lt;li&gt;What a project's target branch still waits for is the **Main Queue** in the sidebar, in place of Next Release and the rows of releases that were cut: how much is left, the sessions at work on it and the todos that wait. It goes by itself once the last has merged. **Merged Since Last Release…**, in the project's menu, lists what merged, with dates, and starts over when you tag a release on that branch. The empty groups Next Release and Waiting to Merge, from before, are deleted. (aizy-m3f.11)&lt;/li&gt;
 &lt;li&gt;Aizy no longer cuts a release onto a branch of its own, checks it, picks fixes onto it or opens a hot fix release: &lt;code&gt;aizy release cut&lt;/code&gt;, &lt;code&gt;check&lt;/code&gt;, &lt;code&gt;checked&lt;/code&gt;, &lt;code&gt;out&lt;/code&gt;, &lt;code&gt;open&lt;/code&gt; and &lt;code&gt;pick&lt;/code&gt; are gone, with &lt;code&gt;--release&lt;/code&gt; and &lt;code&gt;--on-branch&lt;/code&gt;, &lt;code&gt;/aizy:pick&lt;/code&gt; and &lt;code&gt;afterCut&lt;/code&gt; in a way of working. A project has its next release alone, the list of what its target branch waits for, and a release is the tag you make there. A fix for a release that is out is written on a branch you make from its tag, in a session started with &lt;code&gt;aizy session new --base&lt;/code&gt;: ask the orchestrator for it in plain words. A release you had cut gives its list to the next release (aizy-m3f.12)&lt;/li&gt;
+&lt;li&gt;On a phone, the list of sessions looks like the Mac's sidebar and fits more on the screen: the title, the shaded card under each computer and the lines between rows are gone. Each computer's Aizy version, or when it was last seen, is on a line of its own under its name, so a long name no longer cuts it off. (aizy-ie8)&lt;/li&gt;
+&lt;li&gt;On a phone or tablet, a check mark over a session or a document marks it as idle, beside the down arrow that goes to the next one waiting. (aizy-ie8)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Fixed&lt;/h3&gt;
 &lt;ul&gt;
@@ -136,7 +138,7 @@
 &lt;li&gt;A Claude account's usage no longer goes back to an old number when a session that has been idle for days draws its status line again: the newest reading stays, with its age, in the sidebar, in &lt;code&gt;aizy usage&lt;/code&gt; and in the status line Aizy draws. (aizy-w7h)&lt;/li&gt;
 &lt;li&gt;Making a worktree no longer now and then empties the project's list of worktrees in the sidebar for a moment, or makes another request fail with "failed to read .git/worktrees/…/commondir", when Aizy looked at the list just as git was making it. (aizy-4xd)&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.9/Aizy-2.0.0-beta.9.zip" length="42728185" type="application/octet-stream" sparkle:edSignature="HX08aswUIMIlbf3YFLfatSHbvzbIN9UaR5wmTI6CKA0I7Q/VFzSgCP3vaT5ZTNCowBhk5oEiXOQq5oV3FWMWAw=="/>
+      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.10/Aizy-2.0.0-beta.10.zip" length="42729236" type="application/octet-stream" sparkle:edSignature="gC8suPN/QIam6EvxDlq36II0znQVekQ9xny553tED1YbUfD18E6xMCZ+BK2eGN2CdXw3zKCbSU2Wz9K5W1GcAQ=="/>
     </item>
   </channel>
 </rss>
