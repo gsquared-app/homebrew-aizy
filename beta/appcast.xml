@@ -3,10 +3,10 @@
   <channel>
     <title>Aizy</title>
     <item>
-      <title>2.0.0-beta.12</title>
-      <pubDate>Wed, 30 Dec 2026 04:30:33 +0000</pubDate>
-      <sparkle:version>4041</sparkle:version>
-      <sparkle:shortVersionString>2.0.0-beta.12</sparkle:shortVersionString>
+      <title>2.0.0-beta.13</title>
+      <pubDate>Wed, 30 Dec 2026 21:54:55 +0000</pubDate>
+      <sparkle:version>4081</sparkle:version>
+      <sparkle:shortVersionString>2.0.0-beta.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -95,6 +95,10 @@
 &lt;li&gt;**Report Issue** tells Aizy's maker of a problem, with the details filled in: your device and its system, the version of Aizy, your computers, projects and sessions by name, and the end of Aizy's own logs, never what a session printed. You say what happened, read each part before it goes, and can leave any out or hide the names. It is in the Help menu on a computer, in Settings on a phone or tablet, and in the menu of a session or a computer in the sidebar. &lt;code&gt;aizy report&lt;/code&gt; does the same in a terminal. (aizy-71q)&lt;/li&gt;
 &lt;li&gt;Aizy's ways of working run on any agent: the orchestrator and Epic Leaders on Claude Code, Codex and Antigravity, so a computer with only one of them has them too, and sessions of all three can work side by side in one project. The docs have one table of what runs on which agent, and say how to write a way of your own that runs on all of them. (aizy-w9c.16)&lt;/li&gt;
 &lt;li&gt;You can try an epic before it lands: **Try in a Worktree**, in the epic's menu, opens a worktree at the tip of the epic's branch with a terminal in it, ready for your project's own build. &lt;code&gt;aizy epic try&lt;/code&gt; does the same. Chosen again, it is the same worktree, moved to where the epic is by then if you changed nothing in it. (aizy-idwh)&lt;/li&gt;
+&lt;li&gt;**Keep Document** is in the menu of every temporary document while its worktree is still there, on a computer, a phone and a tablet, and &lt;code&gt;aizy doc keep&lt;/code&gt; does the same. The page then stays when the worktree is merged, abandoned or removed. Of a file inside the worktree itself, Aizy keeps a copy with the images it shows. (aizy-17wl)&lt;/li&gt;
+&lt;li&gt;**Set Up…** under Local Models in Settings sets up a local model in one go on a Mac with Apple silicon and 48 GB of memory or more: it installs or updates Ollama with Homebrew, downloads &lt;code&gt;qwen3.6:35b&lt;/code&gt; with a bar that shows how far it is, tests it and adds it, after listing what it would do. &lt;code&gt;aizy local-model setup&lt;/code&gt; does the same. The form that adds a model yourself is now **Advanced…**. (aizy-pml.11)&lt;/li&gt;
+&lt;li&gt;Removing a local model can delete its download from Ollama too: **Remove and Delete Download**, or &lt;code&gt;aizy local-model remove --delete-download&lt;/code&gt;. (aizy-pml.11)&lt;/li&gt;
+&lt;li&gt;Settings has an **Agents** tab in place of Claude, with the command, flags, variables, default model and top model of each agent a computer has: Claude Code, Codex and Antigravity. A project sets its own for each agent, and the model of each role that plans is there too, moved from the Projects tab. From a terminal: &lt;code&gt;aizy config agent-flags --agent codex "--search"&lt;/code&gt;, &lt;code&gt;agent-command&lt;/code&gt;, &lt;code&gt;agent-env&lt;/code&gt;, &lt;code&gt;aizy config default-model --agent codex&lt;/code&gt;, and &lt;code&gt;aizy project set --agent-flags&lt;/code&gt;, &lt;code&gt;--agent-env&lt;/code&gt; and &lt;code&gt;--agent-model&lt;/code&gt;. Codex and Antigravity take only the flags Aizy knows, so that none can undo the sandbox Aizy gives their sessions. (aizy-w9c.17)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
@@ -157,8 +161,9 @@
 &lt;li&gt;On macOS 26, a newly installed Aizy could stay offline for good, with "Aizy could not start its service, aizyd" in the sidebar, however often it was opened or installed again. Aizy now puts that right by itself as it opens. (aizy-1bp)&lt;/li&gt;
 &lt;li&gt;A Claude account's usage no longer goes back to an old number when a session that has been idle for days draws its status line again: the newest reading stays, with its age, in the sidebar, in &lt;code&gt;aizy usage&lt;/code&gt; and in the status line Aizy draws. (aizy-w7h)&lt;/li&gt;
 &lt;li&gt;Making a worktree no longer now and then empties the project's list of worktrees in the sidebar for a moment, or makes another request fail with "failed to read .git/worktrees/…/commondir", when Aizy looked at the list just as git was making it. (aizy-4xd)&lt;/li&gt;
+&lt;li&gt;In Getting Started, after New Project, ticking **Don't show again** now lets you leave at once: on whichever page you are, **Done** takes the place of **Next**, and it or Return closes the pages. Before, it only stopped them for the next project. (aizy-4vaf)&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.12/Aizy-2.0.0-beta.12.zip" length="44192479" type="application/octet-stream" sparkle:edSignature="bAWNL6T9cFJrlUvabpjgQnBxKcQE4e8zxMs1c5XDP5gHcMncJWW4uQByUXT9HxgW/wVOENz/Q2HKmKyLyt2UBA=="/>
+      <enclosure url="https://github.com/gsquared-app/homebrew-aizy/releases/download/v2.0.0-beta.13/Aizy-2.0.0-beta.13.zip" length="45078759" type="application/octet-stream" sparkle:edSignature="z4aYELyDfcpRPuQbjRfhuN0snmEE+7WVnbCnH45Nt409T6ROb+TSv/HiZ0HQ9RZZASTZ2Ztw0x7W+uIptihbBw=="/>
     </item>
   </channel>
 </rss>
